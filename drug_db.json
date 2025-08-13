@@ -1,0 +1,20 @@
+{
+  "Paracetamol": {
+    "max_dose_mg": 4000,
+    "pregnancy_risk": false,
+    "interactions": [],
+    "alternatives": ["Acetaminophen"]
+  },
+  "Ibuprofen": {
+    "max_dose_mg": 1200,
+    "pregnancy_risk": true,
+    "interactions": ["Aspirin"],
+    "alternatives": ["Naproxen"]
+  },
+  "Amoxicillin": {
+    "max_dose_mg": 1500,
+    "pregnancy_risk": false,
+    "interactions": ["Methotrexate"],
+    "alternatives": ["Penicillin"]
+  }
+}
